@@ -1,0 +1,17 @@
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\bin\Debug\StoreX_Sales.exe.config
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\bin\Debug\StoreX_Sales.exe
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\bin\Debug\StoreX_Sales.pdb
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.csproj.AssemblyReference.cache
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.Login.resources
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.MainForm.resources
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.Properties.Resources.resources
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.csproj.GenerateResource.cache
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.csproj.CoreCompileInputs.cache
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.exe
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.pdb
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.exe.config
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.ProductManagement.resources
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.SalesForm.resources
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.EmployeeManagementForm.resources
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.StatisticsForm.resources
+C:\Users\dva10\Source\Repos\StoreX_Sales\StoreX_Sales\obj\Debug\StoreX_Sales.CustomerManagementForm.resources
